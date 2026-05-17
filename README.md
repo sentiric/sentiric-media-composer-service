@@ -1,2 +1,3 @@
 # sentiric-media-composer-service
 sentiric-media-composer-service, yapay zeka tarafından üretilen video, konuşma, müzik ve ses efektlerini zaman çizelgesi (timeline) üzerinde senkronize ederek sinematik bir final sahnesine dönüştüren medya orkestrasyon servisidir. 
+Servis; gelen videoları, konuşmalarını, arka plan müziklerini ve ses efektlerini doğru zamanlarda birleştirir, miksler ve tek bir MP4 çıktı olarak render eder.  Bu servis yalnızca medya birleştirme işlemi yapmaz; aynı zamanda sahne akışı, ritim, duygu geçişleri ve hikaye temposunu yönetebilecek şekilde tasarlanmış bir cinematic timeline/composition katmanı görevi görür.
